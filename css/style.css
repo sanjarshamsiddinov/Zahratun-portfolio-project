@@ -1,0 +1,621 @@
+
+/* HEADER SECTION STYLE */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4db84d;
+  position: fixed;
+  width: 100%;
+
+  /* we gave height but not just padding because we want make it sticky */
+  height: 7.2rem;
+  padding: 0 4.8rem;
+  z-index: 2;
+
+}
+/* header span {
+  color: #004d00;
+  font-size: 4.8rem;
+  font-weight: 700;
+
+} */
+.logo {
+  height: 7.4rem;
+}
+/* HEADER NAVIGATION STYLE */
+.main-nav-list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 4.8rem;
+
+}
+.main-nav-link:link,
+.main-nav-link:visited {
+
+  text-decoration: none;
+  display: inline-block;
+  color: #333;
+  font-weight: 500;
+  font-size: 1.8rem;
+  transition: all 0.3s;
+}
+.main-nav-link:hover,
+.main-nav-link:active {
+  color: greenyellow;
+}
+.main-nav-link.nav-cta:link,
+.main-nav-link.nav-cta:visited {
+
+  padding: 1.2rem 2.4rem;
+  border-radius: 9px;
+  color: white;
+  background-color: #067506;
+}
+
+.main-nav-link.nav-cta:hover,
+.main-nav-link.nav-cta:active {
+  background-color: #004d00;
+}
+
+/* MOBILE STYLES */
+.btn-mobile-nav {
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: none;
+
+}
+.icon-mobile-nav {
+  height: 4.8rem;
+  width: 4.8rem;
+  color: #333;
+}
+
+.icon-mobile-nav[name="close-outline"] {
+  display: none;
+}
+/* Sticy navigation */
+
+.sticky {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+
+} 
+
+/* HERO SECTION STYLE */
+
+
+.section-hero {
+background: linear-gradient(to right, #00b09b, #96c93d);
+  padding: 9.6rem 0;
+  padding-top: 8.8rem;
+
+}
+
+.hero{
+  max-width: 130rem;
+  margin: 0 auto;
+  padding: 0 3.2rem;
+  display: grid;
+  gap: 9.6rem;
+  grid-template-columns: 1fr 1fr; 
+  align-items: center;
+
+ 
+}
+
+.hero-description {
+  font-size: 2rem;
+  line-height: 1.6;
+  margin-bottom: 4.8rem;
+  color: #000;
+}
+
+.hero-img {
+  width: 100%;
+}
+.delivered-meals {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  margin-top: 8rem;
+}
+.delivered-imgs {
+  display: flex;
+ 
+}
+
+.delivered-meals img {
+  height: 4.8rem;
+  width: 4.8rem;
+  border-radius: 50%;
+  margin-right: -1.6rem;
+  border: 3px solid blue;
+
+} 
+
+.delivered-meals img:last-child {
+  margin: 0;
+}
+.delivered-text {
+   font-size: 1.8rem;
+   font-weight: 600;
+}
+
+.delivered-meals span {
+  color: rgb(1, 67, 1);
+  font-weight: 700;
+}
+
+/* FEATURED IN SECTION */
+.section-featured {
+  padding: 4.8rem 0 3.2rem 0;
+}
+.heading-featured-in {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.75px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2.4rem;
+  color: #888;
+}
+.logos {
+  display: flex;
+  justify-content: space-between;
+}
+.logos img {
+  height: 3.2rem;
+  filter: brightness(0);
+  opacity: 60%;
+}
+/* SECTION HOW IT WORKS */
+.section-how {
+  padding: 9.6rem;
+  padding-bottom: 0;
+}
+
+.step-number {
+  font-size: 8.6rem;
+  font-weight: 600;
+  color: #036217;
+  margin-bottom: 1.2rem;
+}
+.step-description {
+  font-size: 1.8rem;
+  line-height: 1.8;
+
+}
+.step-img-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.step-img-box::before,
+.step-img-box::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  content: "";
+  display: block;
+  border-radius: 50%; 
+
+}
+.step-img-box::before {
+  width: 35rem;
+  height: 35rem;
+  border: 3px solid #999;
+  background-color:#4db84d ;
+  z-index: -2;
+}
+.step-img-box::after {
+  width: 28rem;
+  height: 28rem;
+  background-color: #05a327;
+  z-index: -1;
+}
+.step-img {
+  width: 40%;
+}
+
+/* MEALS SECTION  */
+.section-meals {
+  padding: 9.6rem 0 ;
+}
+.meal {
+  box-shadow: 0 2.4rem 4.8rem rgb(0,0,0, 7.5%);
+  border-radius: 11px;
+  overflow: hidden;
+  transition: all 0.4s;
+}
+.meal:hover {
+  transform: translateY(-1.2rem);
+  box-shadow: 0 3.2rem 6.4rem rgb(0,0,0, 6%);
+}
+.meal-content {
+  padding: 3.8rem 4.8rem 4.8rem 4.8rem;
+}
+.meal-tags {
+  padding-bottom: 1.2rem;
+  display: flex;
+  gap: 0.4rem;
+  
+}
+.tag {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  color: #333;
+  border-radius: 100px;
+  font-weight: 600;
+ 
+}
+.tag__vegetarian {
+    background-color: #51cf66;
+}
+.tag__vegan {
+  background-color:#94d82d ;
+}
+.tag__paleo {
+  background-color:orange ;
+}
+.meal-title {
+  font-size: 2.4rem;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 3.2rem;
+
+}
+.meal-attributes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  
+}
+.meal-attribute {
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+.meal-icon {
+  font-size: 2.4rem;
+
+}
+.meal-icon-1 {
+  color: #F27D0C;
+}
+.meal-icon-2 {
+  color: #b4bdc7;
+}
+.meal-icon-3 {
+  color: gold;
+}
+.meal-img {
+  width: 100%;
+
+}
+
+
+.all-recipes {
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+/* TESTIMONIALS STYLE SECTION */
+.section-testimonials {
+  background: linear-gradient(to right, #00b09b, #96c93d);
+  display: grid;
+  grid-template-columns: 60fr 40fr;
+  align-items: center;
+}
+.testimonials-container {
+    padding: 9.6rem 2.4rem;
+}
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 4.8rem;
+  column-gap: 8rem;
+
+}
+
+.testimonial-img {
+  width: 8.4rem;
+  border-radius: 50%;
+  margin-bottom: 1.2rem;
+  border: 3px solid blue;
+}
+.testimonial-text {
+  font-size: 1.8rem;
+  line-height: 1.8;
+  margin-bottom: 1.6rem;
+  color: black;
+}
+.testimonial-name {
+  font-size: 1.6rem;
+  color: black;
+
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6rem;
+  padding: 1.6rem 0;
+
+}
+
+.gallery-item img{
+  display: block;
+  width: 100%;
+  border-radius: 50%;
+  transition: all 0.4s ease-in-out;
+
+}
+.gallery-text {
+  text-align: center;
+  font-size: 1.6rem;
+  padding-top: 0.5rem;
+  font-weight: 600;
+  color: black;
+}
+.gallery-item img:hover {
+  padding: 0.8rem;
+  transform: scale(1.13);
+}
+/* PRICING SECTION STYLES */
+.section-pricing {
+  padding: 9.6rem 0;
+
+}
+.pricing-plan {
+
+  border-radius: 150px 0 150px 0;
+  padding: 4.8rem;
+  width: 75%;
+  justify-items: end;
+  
+}
+.pricing-plan__starter {
+  justify-self: end;
+  background-color: #f9e2fd;
+  display: flex;
+  flex-direction: column;
+}
+.pricing-plan__complete {
+    background-image: linear-gradient(to top right, #4db84d, gold);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.pricing-plan__complete::after {
+  content: "Qulay narx";
+  position: absolute;
+  top: 6%;
+  right: -15%;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+  color: gold;
+  font-weight: 700;
+  background-color: rgb(139, 62, 62);
+  padding: 1.2rem 6rem ;
+  transform: rotate(45deg );
+
+
+}
+.plan-header {
+  text-align: center;
+  margin-bottom: 4.8rem;
+}
+.plan-name {
+  color: #4db84d;
+  font-weight: 600;
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.75;
+  margin-bottom: 3.2rem;
+}
+.plan-price {
+  font-size: 6.2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 1.6rem;
+}
+.plan-price span {
+  font-size: 5rem;
+  font-weight: 500;
+  margin-right: 0.8rem;
+}
+.plan-text {
+  font-size: 1.6rem;
+  line-height: 1.6;
+  color: #6f6f6f;
+}
+.plan-sign-up {
+  text-align: center;
+  margin-top: 4.8rem;
+}
+.plan-details {
+  font-size: 1.6rem;
+  line-height: 1.6;
+  text-align: center;
+}
+.feature-icon {
+  color:   green;
+  height: 5.2rem;
+  width: 5.2rem;
+  margin-bottom: 3.2rem;
+  background-color:  #f9e2fd ;
+  padding: 1.6rem;
+  border-radius: 50%;
+
+}
+.feature-title {
+  font-size: 2.4rem;
+  color:#333;
+  font-weight: 700;
+  margin-bottom: 1.6rem;
+}
+.feature-text {
+  font-size: 1.8rem ;
+  line-height: 1.8;
+}
+/* SECTION CTA STYLES */
+.section-cta {
+  padding: 7.6rem 0;
+
+  
+}
+.cta {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  box-shadow: 0 2.4rem 4.8rem rgb(0,0,0, 15%);
+  border-radius:11px;
+  background-image: linear-gradient(to right bottom,#4db84d,#12EE12, green);
+  overflow: hidden;
+}
+ 
+.heading-secondary-2 {
+  font-size: 4.2rem;
+  margin-bottom: 2.4rem;
+}
+.cta-text-box{
+  padding: 7rem;
+}
+.cta-text {
+  font-size: 1.8rem;
+  line-height: 1.8;
+  margin-bottom: 4.8rem;
+}
+.cta .heading-secondary {
+  color: #000;
+}
+.cta-img-box {
+ background-image: linear-gradient(to right bottom,#12ee123e, #00800041), url("../img/eating.jpg");
+ background-size: cover;
+ background-position: center;
+}
+
+.cta-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 3.2rem;
+  row-gap: 2.4rem;
+}
+
+.cta-form label {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+.cta-form input,
+.cta-form select {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.8rem;
+  font-family: inherit;
+  border: none;
+  background-color: antiquewhite;
+  border-radius: 9px ;
+  box-shadow: 0 1px 2px rgb(0,0,0,50%);
+
+}
+.cta-form input::placeholder {
+  color: #777;
+}
+.cta-form select {
+  background-color: antiquewhite;
+  height:4.2rem ;
+}
+.cta *:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.6rem rgb(0, 127, 255, 60%);
+}
+
+
+/* FOOTER SECTION STYLES */
+.footer {
+  padding: 12.8rem 0;
+  border-top: 1px solid #12EE12;
+  background-color: #1a1a1a;
+}
+.grid__footer {
+  grid-template-columns: 1.5fr 1.5fr 1fr 1fr 1fr;
+}
+.logo-col {
+  display: flex;
+  flex-direction: column ;
+  align-items: center;
+}
+.footer-logo {
+  display: block;
+  margin-bottom: 3.2rem;
+}
+.social-links {
+  list-style: none;
+  display: flex;
+  gap: 2.4rem;
+}
+.social-icon {
+  height: 2.4rem;
+  width: 2.4rem;
+  color: white;
+}
+.footer-logo img {
+  width: 12.5rem;
+  height: 12.5rem;
+}
+.copyright {
+  line-height: 1.6;
+  font-size: 1.4rem;
+  color: #cccccc;
+  margin-top: auto;
+  text-align: center;
+}
+.footer-heading {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 4rem;
+  color: #cccccc;
+}
+.contacts {
+  font-style: normal;
+  font-size: 1.6rem;
+  line-height: 1.6;
+}
+.address {
+  margin-bottom: 2.4rem;
+  color: #12EE12;
+}
+.footer-nav {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+
+}
+.footer-link:link,
+.footer-link:visited {
+  text-decoration: none;
+  font-size: 1.6rem;
+  color: #f8b400;
+  transition: all 0.3s ease;
+}
+
+.footer-link:hover,
+.footer-link:active {
+  color: #cccccc;
+  font-weight: 600;
+}

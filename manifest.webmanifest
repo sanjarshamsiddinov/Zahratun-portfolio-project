@@ -1,0 +1,11 @@
+{
+  "icons": [
+    {"src": "img/logo-for-192.png",
+    "type": "image /png",
+    "sizes":"192x192"},
+        {"src": "img/Badge Logo-2.png",
+        "type": "image /png",
+        "sizes":"192x192"}
+  ]
+}
+ 
